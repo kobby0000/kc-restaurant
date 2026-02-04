@@ -1,0 +1,100 @@
+
+.about_showcase_wrapper {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,.6)), url('/public/image2.jpg')no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.about_showcase_wrapper h1 {
+    color: var(--white-color);
+}
+
+.about_showcase_wrapper .arrow {
+    color: var(--white-color);
+    font-size: 3rem;
+    justify-self: flex-end;
+    margin-bottom: -6rem;
+    transition: var(--transition);
+}
+
+.about_showcase_wrapper .arrow:hover {
+    opacity: .7;
+    transform: translatey(-5px);
+}
+
+/* ============ SECTION: ABOUT_HISTORY ============ */
+#about_history {
+    background: linear-gradient(rgba(0,0,0,.6)),url('/public/res2.jpg') ;
+    perspective: 1000px;
+    padding: 4rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+.about_history_wrapper {
+    display: flex;
+    gap: 1rem;
+
+}
+
+.about_history_wrapper .left {
+    margin-top: .5rem;
+    flex: 1;
+}
+
+.about_history_wrapper h2{
+    margin-bottom: 1rem;
+}
+
+.about_history_wrapper p {
+    margin-bottom: .5rem;
+    color: var(--white-color);
+}
+
+.about_history_wrapper .right,
+ .about_history_wrapper .left {
+    flex: 1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+    transform-style: preserve-3d;
+}
+
+.about_history_wrapper img {
+    height: 500px;
+}
+
+.about_history_wrapper .year {
+    position: absolute;
+    bottom: -2rem;
+    color: var(--white-color);
+    font-size: 4rem;
+    font-family: var(--playball-font);
+}
+
+
+
+
+
+                /* ========== MEDIA QUERIES ============ */
+@media (max-width: 600px) {
+    .about_history_wrapper {
+    flex-direction: column;
+    margin: 4rem auto;
+    max-width: 100%;
+}
+
+.about_history_wrapper .right.container {
+    max-width: 100%;
+}
+
+.about_history_wrapper h2{
+    font-size: 2.5rem;
+}
+}
